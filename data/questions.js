@@ -1,5 +1,5 @@
 window.QUIZ_DATA = {
-  updated: "2026-11-23",
+  updated: "2026-11-26",
   subjects: [
     {
       id: "chi",
@@ -309,6 +309,20 @@ window.QUIZ_DATA = {
             {q:"She is wearing ____ orange dress and ____ blue hat.", options:["a / an","an / a","an / an"], a:1, why:"orange starts with a vowel sound → an; blue hat → a."},
             {q:"Choose the odd one out (not a piece of clothing):", options:["dress","trousers","banana"], a:2, why:"A banana is food, not clothing."},
             {q:"It is hot now. I should ____ my thick coat.", options:["put on","take off","eat"], a:1, why:"When it is hot, we take off a thick coat, not put it on."}
+          ]
+        },
+        {
+          id: "eng-transport",
+          title: "Transport",
+          questions: [
+            {q:"I go to school ____ bus. My grandpa goes to the park ____ foot.", options:["by / by","by / on","on / by"], a:1, why:"We say by bus, but on foot."},
+            {q:"The MTR is a kind of ____. A ferry goes on the ____.", options:["train / water","bicycle / sky","plane / road"], a:0, why:"The MTR is a train; a ferry travels on the water."},
+            {q:"____ do you go to the library? I ____ there by minibus.", options:["Where / goes","How / go","Who / going"], a:1, why:"Ask How do you go...? I go there by minibus."},
+            {q:"There ____ one tram. There ____ two taxis.", options:["is / are","are / is","is / is"], a:0, why:"One tram → there is; two taxis → there are."},
+            {q:"Tom goes to school on foot. He ____ to school. Mary goes ____ MTR.", options:["walks / by","walk / by","walks / on"], a:0, why:"He walks; we say by MTR."},
+            {q:"Little Bunny: \"I go to grandma's home ____ ferry.\"", options:["by","on","under"], a:0, why:"We say by ferry."},
+            {q:"Which one cannot fly?", options:["a plane","a helicopter","a tram"], a:2, why:"A tram runs on rails on the road; it cannot fly."},
+            {q:"How ____ Mr Chan go to the market? He ____ by taxi.", options:["do / go","does / goes","does / go"], a:1, why:"Mr Chan (he) → How does...? He goes by taxi."}
           ]
         }
       ]
@@ -621,6 +635,20 @@ window.QUIZ_DATA = {
             {q:"保護眼睛較合適的做法是？", options:["在很暗的地方長時間看書","看電子屏幕時常常休息，並保持適當距離","用髒手大力揉眼睛"], a:1, why:"用眼要休息和保持距離；不要在過暗的地方長時間看，也不要用髒手揉眼。"},
             {q:"哪一組配對全部正確？", options:["眼睛看、耳朵聽、鼻子嗅、舌頭嚐、皮膚感覺冷熱","眼睛聽、耳朵看、鼻子嚐、舌頭嗅、皮膚唱歌","眼睛嗅、耳朵嚐、鼻子看、舌頭聽、皮膚飛翔"], a:0, why:"視覺靠眼睛，聽覺靠耳朵，嗅覺靠鼻子，味覺靠舌頭，觸覺靠皮膚。"},
             {q:"以下哪一項「不正確」？", options:["用硬物用力挖耳朵是危險的","巨大的聲響可能傷害聽覺","越靠近喇叭大聲聽歌，對耳朵越好"], a:2, why:"過大或過近的聲音會傷害耳朵，並不是越大越好。"}
+          ]
+        },
+        {
+          id: "gs-festivals",
+          title: "節日與習俗",
+          questions: [
+            {q:"農曆新年時，小朋友向長輩拜年，長輩常常會派什麼？", options:["利是（紅包）","月餅","粽子"], a:0, why:"新年拜年時，長輩常會派利是；月餅是中秋食品，粽子是端午食品。"},
+            {q:"中秋節晚上，我們常會賞____和提____。", options:["月亮／燈籠","太陽／雨傘","星星／書包"], a:0, why:"中秋節有賞月和提燈籠的習俗。"},
+            {q:"端午節最常見到的活動和食品是？", options:["舞獅和年糕","划龍舟和吃粽子","賞月和吃湯圓"], a:1, why:"端午節有划龍舟和吃粽子的習俗；湯圓較常在冬至或元宵出現。"},
+            {q:"以下哪一項較像「過節時和家人團圓」的做法？", options:["一個人關在房裡整天玩電子遊戲，不跟家人說話","和家人一起吃飯、聊天，分享節日食物","把節日食物全部藏起來，不讓別人吃"], a:1, why:"許多節日都着重家人團聚和互相分享。"},
+            {q:"哪一組配對全部正確？", options:["新年吃年糕、中秋吃月餅、端午吃粽子","新年吃月餅、中秋吃粽子、端午吃年糕","新年吃粽子、中秋吃年糕、端午吃月餅"], a:0, why:"年糕多在新年出現，月餅在中秋，粽子在端午。"},
+            {q:"過農曆新年時，較合適的做法是？", options:["對長輩說「新年快樂」，並注意禮貌","大聲喧嘩搗亂，不理會家人","把別人的利是搶走"], a:0, why:"新年要有禮貌地向長輩拜年和祝賀。"},
+            {q:"聖誕節在香港的學校和商場，常見到什麼佈置？", options:["燈飾、聖誕樹和聖誕卡","划龍舟的場地和粽子攤位","只放月餅和燈籠，沒有其他裝飾"], a:0, why:"聖誕節常見聖誕樹、燈飾和互相送卡；龍舟和粽子屬於端午。"},
+            {q:"以下哪一項「不正確」？", options:["不同節日有不同的食物和活動","過節時我們可以感恩、尊敬長輩和關心家人","所有節日都必須放鞭炮，愈吵愈好"], a:2, why:"節日各有習俗，但不是每個節日都放鞭炮；在城市裡更要注意安全和公德。"}
           ]
         }
       ]
