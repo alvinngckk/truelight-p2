@@ -1,5 +1,5 @@
 window.QUIZ_DATA = {
-  updated: "2026-11-30",
+  updated: "2026-12-03",
   subjects: [
     {
       id: "chi",
@@ -337,6 +337,20 @@ window.QUIZ_DATA = {
             {q:"Little Bunny: \"I go to grandma's home ____ ferry.\"", options:["by","on","under"], a:0, why:"We say by ferry."},
             {q:"Which one cannot fly?", options:["a plane","a helicopter","a tram"], a:2, why:"A tram runs on rails on the road; it cannot fly."},
             {q:"How ____ Mr Chan go to the market? He ____ by taxi.", options:["do / go","does / goes","does / go"], a:1, why:"Mr Chan (he) → How does...? He goes by taxi."}
+          ]
+        },
+        {
+          id: "eng-park",
+          title: "At the park",
+          questions: [
+            {q:"There ____ a slide in the park. There ____ two swings.", options:["is / are","are / is","is / is"], a:0, why:"One slide → there is; two swings → there are."},
+            {q:"The children are ____ on the see-saw. Mum is ____ on the bench.", options:["playing / sitting","play / sit","plays / sits"], a:0, why:"Now → present continuous: are playing, is sitting."},
+            {q:"The ball is ____ the bench. The bird is ____ the tree.", options:["under / in","in / under","on / under"], a:0, why:"The ball is under the bench; we say a bird is in the tree."},
+            {q:"____ is on the swing? It is May. She is ____.", options:["Who / swinging","What / swing","Where / swings"], a:0, why:"Ask Who is on the swing? She is swinging."},
+            {q:"Little Bunny: \"I ____ a kite in the park. Look! It is flying ____ the sky.\"", options:["fly / on","am flying / in","flying / under"], a:1, why:"I am flying a kite; a kite flies in the sky."},
+            {q:"Which one do we usually find in a park?", options:["a cooker","a slide","a bed"], a:1, why:"A slide is playground equipment; a cooker and a bed are at home."},
+            {q:"Tom and I ____ football now. We ____ happy.", options:["play / is","are playing / are","is playing / are"], a:1, why:"Tom and I → we are playing; we are happy."},
+            {q:"Don't ____ on the wet grass. Please ____ in the queue for the slide.", options:["run / wait","running / waiting","runs / waits"], a:0, why:"Don't and Please take the base verb: Don't run; Please wait."}
           ]
         }
       ]
@@ -677,6 +691,20 @@ window.QUIZ_DATA = {
             {q:"過農曆新年時，較合適的做法是？", options:["對長輩說「新年快樂」，並注意禮貌","大聲喧嘩搗亂，不理會家人","把別人的利是搶走"], a:0, why:"新年要有禮貌地向長輩拜年和祝賀。"},
             {q:"聖誕節在香港的學校和商場，常見到什麼佈置？", options:["燈飾、聖誕樹和聖誕卡","划龍舟的場地和粽子攤位","只放月餅和燈籠，沒有其他裝飾"], a:0, why:"聖誕節常見聖誕樹、燈飾和互相送卡；龍舟和粽子屬於端午。"},
             {q:"以下哪一項「不正確」？", options:["不同節日有不同的食物和活動","過節時我們可以感恩、尊敬長輩和關心家人","所有節日都必須放鞭炮，愈吵愈好"], a:2, why:"節日各有習俗，但不是每個節日都放鞭炮；在城市裡更要注意安全和公德。"}
+          ]
+        },
+        {
+          id: "gs-grow",
+          title: "生長與成長",
+          questions: [
+            {q:"小朋友會長高、身體會慢慢長大，主要是因為什麼？", options:["有足夠的營養、休息和適當運動","每天只吃糖和很少睡覺","整天坐着不動，又不喝水"], a:0, why:"成長需要均衡飲食、足夠休息和適當運動。"},
+            {q:"大約六至七歲時，很多小朋友會開始換牙。較合適的做法是？", options:["早晚刷牙，乳牙鬆動時告訴家長，不要用髒手用力拔牙","用髒手把鬆動的牙硬拔出來","牙齒鬆了就不用再刷牙"], a:0, why:"換牙期間更要保持口腔清潔；乳牙鬆動時應告訴家長，不要用髒手自行用力拔牙。"},
+            {q:"為甚麼我們需要足夠的睡眠？", options:["睡眠幫助身體休息和成長","睡眠會令我們長不高","小朋友完全不需要睡覺"], a:0, why:"足夠睡眠讓身體休息，也有助成長。"},
+            {q:"哪一組都是幫助身體健康成長的習慣？", options:["均衡飲食、每天適量運動、準時睡覺","通宵玩電子遊戲、不吃早餐、很少喝水","只吃零食、不做運動、很少梳洗"], a:0, why:"均衡飲食、適量運動和充足睡眠，都有助健康成長。"},
+            {q:"班上有些同學長得較快，有些較慢。較正確的看法是？", options:["每人成長速度可以不同，不必常常比較高低","一定要比所有同學都高才算正常","長得慢就代表不用吃飯和睡覺"], a:0, why:"每人成長速度不盡相同，不必常常跟別人比較。"},
+            {q:"做運動對成長有什麼好處？", options:["有助骨骼和肌肉強壯，也讓身心愉快","做一次運動就會立刻長高十厘米","做完運動後就不用再吃飯和睡覺"], a:0, why:"適量運動有助身體強健，也令人心情愉快；成長仍需要飲食和休息。"},
+            {q:"以下哪一項「不正確」？", options:["小朋友會換牙、長高，是成長的一部分","生病或不適時，應告訴家長或老師","為了快快長大，可以不睡覺、只吃很多糖"], a:2, why:"不睡覺和只吃糖並不能幫助健康成長，反而影響身體。"},
+            {q:"衣鞋怎樣穿才較合適？", options:["選擇合身的衣鞋，太緊會不舒服，也影響活動","鞋子愈細愈好，緊緊卡住最好","無論天氣如何都只穿一件單衣"], a:0, why:"身體會長大，衣鞋要合身；太緊不舒服，也不方便活動。"}
           ]
         }
       ]
