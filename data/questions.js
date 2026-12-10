@@ -1,5 +1,5 @@
 window.QUIZ_DATA = {
-  updated: "2026-12-07",
+  updated: "2026-12-10",
   subjects: [
     {
       id: "chi",
@@ -365,6 +365,20 @@ window.QUIZ_DATA = {
             {q:"Which one do we usually find in a park?", options:["a cooker","a slide","a bed"], a:1, why:"A slide is playground equipment; a cooker and a bed are at home."},
             {q:"Tom and I ____ football now. We ____ happy.", options:["play / is","are playing / are","is playing / are"], a:1, why:"Tom and I → we are playing; we are happy."},
             {q:"Don't ____ on the wet grass. Please ____ in the queue for the slide.", options:["run / wait","running / waiting","runs / waits"], a:0, why:"Don't and Please take the base verb: Don't run; Please wait."}
+          ]
+        },
+        {
+          id: "eng-hobbies",
+          title: "Hobbies",
+          questions: [
+            {q:"I like ____ stamps in my free time.", options:["collecting","collect","collects"], a:0, why:"After like, we often use verb-ing: like collecting."},
+            {q:"Ben ____ playing chess. He plays with Grandpa every Sunday.", options:["like","likes","liking"], a:1, why:"Ben (he) + likes."},
+            {q:"____ you like drawing? Yes, I do.", options:["Does","Are","Do"], a:2, why:"We ask Do you like...?"},
+            {q:"Little Bunny can ____ a bike, but he ____ swim.", options:["ride / can't","rides / can't","riding / can"], a:0, why:"After can we use the base verb: can ride. can't means cannot."},
+            {q:"Panda Pip's hobby is ____ songs.", options:["sing","sings","singing"], a:2, why:"A hobby is often an -ing activity: singing songs."},
+            {q:"\"What is your hobby?\" \"I like ____.\"", options:["read stories","reading stories","reads stories"], a:1, why:"like + -ing: reading stories."},
+            {q:"She ____ dance, but she cannot play the piano.", options:["cans","canning","can"], a:2, why:"can + base verb. can does not add -s."},
+            {q:"Choose the odd one out (not a hobby):", options:["a pencil case","painting","skipping rope"], a:0, why:"Painting and skipping rope can be hobbies. A pencil case is a thing, not a hobby."}
           ]
         }
       ]
@@ -733,6 +747,20 @@ window.QUIZ_DATA = {
             {q:"做運動對成長有什麼好處？", options:["有助骨骼和肌肉強壯，也讓身心愉快","做一次運動就會立刻長高十厘米","做完運動後就不用再吃飯和睡覺"], a:0, why:"適量運動有助身體強健，也令人心情愉快；成長仍需要飲食和休息。"},
             {q:"以下哪一項「不正確」？", options:["小朋友會換牙、長高，是成長的一部分","生病或不適時，應告訴家長或老師","為了快快長大，可以不睡覺、只吃很多糖"], a:2, why:"不睡覺和只吃糖並不能幫助健康成長，反而影響身體。"},
             {q:"衣鞋怎樣穿才較合適？", options:["選擇合身的衣鞋，太緊會不舒服，也影響活動","鞋子愈細愈好，緊緊卡住最好","無論天氣如何都只穿一件單衣"], a:0, why:"身體會長大，衣鞋要合身；太緊不舒服，也不方便活動。"}
+          ]
+        },
+        {
+          id: "gs-friends",
+          title: "朋友與相處",
+          questions: [
+            {q:"同學在操場跌倒，小勇士較合適的做法是？", options:["取笑他，叫大家來看","扶他起來，並問他有沒有受傷","立刻跑開，假裝沒看見"], a:1, why:"同學跌倒時應關心和幫忙，不應取笑。"},
+            {q:"和好朋友一起玩積木，較好的做法是？", options:["輪流玩，大家一起分享","搶走全部積木，不准別人碰","把積木藏起來，自己偷偷玩"], a:0, why:"朋友一起玩時應輪流和分享。"},
+            {q:"不小心撞到同學，應該怎樣？", options:["怪同學擋路，大聲責罵","假裝沒有撞到，趕快走開","說「對不起」，表示歉意"], a:2, why:"不小心做錯事，應道歉。"},
+            {q:"朋友比賽輸了，樣子很不開心。你可以怎樣？", options:["安慰他，說下次可以再一起努力","笑他輸了，到處告訴別人","叫他以後不要再參加比賽"], a:0, why:"朋友不開心時，安慰和鼓勵較合適。"},
+            {q:"排隊時有人插隊，較合適的做法是？", options:["用拳頭推開他","有禮貌地提醒他，或告訴老師","自己也跟着插隊"], a:1, why:"遇到插隊，應有禮貌地處理，或請老師幫忙，不應打架。"},
+            {q:"朋友想玩的遊戲和你不同。較好的做法是？", options:["大吵大鬧，一定要對方聽你的","以後都不跟他做朋友","聽一聽對方的想法，再一起商量"], a:2, why:"意見不同時，可以商量，互相尊重。"},
+            {q:"以下哪一項「不正確」？", options:["朋友之間要互相尊重","可以給朋友改難聽的花名來取笑他","朋友有困難時，可以互相幫忙"], a:1, why:"給別人改難聽的花名來取笑，會傷害對方，不是好的相處方法。"},
+            {q:"看見新同學一個人坐在角落，較合適的做法是？", options:["邀請他一起玩或聊天","叫其他同學不要理他","搶走他的文具"], a:0, why:"主動關心新同學，邀請他一起玩，能幫助他融入大家。"}
           ]
         }
       ]
