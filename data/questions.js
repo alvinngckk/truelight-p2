@@ -1,5 +1,5 @@
 window.QUIZ_DATA = {
-  updated: "2026-12-14",
+  updated: "2026-12-17",
   subjects: [
     {
       id: "chi",
@@ -393,6 +393,20 @@ window.QUIZ_DATA = {
             {q:"\"What is your hobby?\" \"I like ____.\"", options:["read stories","reading stories","reads stories"], a:1, why:"like + -ing: reading stories."},
             {q:"She ____ dance, but she cannot play the piano.", options:["cans","canning","can"], a:2, why:"can + base verb. can does not add -s."},
             {q:"Choose the odd one out (not a hobby):", options:["a pencil case","painting","skipping rope"], a:0, why:"Painting and skipping rope can be hobbies. A pencil case is a thing, not a hobby."}
+          ]
+        },
+        {
+          id: "eng-feelings",
+          title: "Feelings",
+          questions: [
+            {q:"Amy gets a birthday present from Grandma. She is very ____.", options:["happy","angry","sleepy"], a:0, why:"A birthday present usually makes Amy feel happy."},
+            {q:"Tom drops his ice cream on the floor. He is ____.", options:["excited","sad","proud"], a:1, why:"Losing his ice cream makes Tom feel sad."},
+            {q:"Momo the cat runs a long way. She is ____ and wants to rest.", options:["hungry","clean","tired"], a:2, why:"After running a long way, Momo feels tired and wants to rest."},
+            {q:"Little Bunny cannot find his mum in the big shop. He is ____.", options:["scared","full","tall"], a:0, why:"Being lost makes Little Bunny feel scared."},
+            {q:"\"____ are you?\" \"I am fine, thank you.\"", options:["Who","How","Where"], a:1, why:"We ask \"How are you?\" to ask about someone's feelings."},
+            {q:"Panda Pip ____ thirsty after playing football. He drinks some water.", options:["am","are","is"], a:2, why:"Panda Pip (he) + is: He is thirsty."},
+            {q:"Ben's sister breaks his toy car. Ben is ____.", options:["angry","hungry","windy"], a:0, why:"When someone breaks his toy, Ben may feel angry. Windy is weather, not a feeling."},
+            {q:"Choose the odd one out (not a feeling):", options:["a pencil","excited","bored"], a:0, why:"Excited and bored are feelings. A pencil is a thing, not a feeling."}
           ]
         }
       ]
@@ -789,6 +803,20 @@ window.QUIZ_DATA = {
             {q:"朋友想玩的遊戲和你不同。較好的做法是？", options:["大吵大鬧，一定要對方聽你的","以後都不跟他做朋友","聽一聽對方的想法，再一起商量"], a:2, why:"意見不同時，可以商量，互相尊重。"},
             {q:"以下哪一項「不正確」？", options:["朋友之間要互相尊重","可以給朋友改難聽的花名來取笑他","朋友有困難時，可以互相幫忙"], a:1, why:"給別人改難聽的花名來取笑，會傷害對方，不是好的相處方法。"},
             {q:"看見新同學一個人坐在角落，較合適的做法是？", options:["邀請他一起玩或聊天","叫其他同學不要理他","搶走他的文具"], a:0, why:"主動關心新同學，邀請他一起玩，能幫助他融入大家。"}
+          ]
+        },
+        {
+          id: "gs-family",
+          title: "家庭與責任",
+          questions: [
+            {q:"家人一起生活，大家較合適的做法是？", options:["只顧自己，不理會別人","互相關心，有需要時互相幫忙","把所有家務都推給一個人做"], a:1, why:"家人一起生活，應互相關心和幫忙，大家分擔。"},
+            {q:"小二的小勇士放學回家後，哪一項是他可以做到的家務？", options:["自己收拾書包和玩具","自己修理壞了的電器","自己煮一鍋湯"], a:0, why:"收拾自己的書包和玩具，是小二小朋友可以做到的家務。修理電器和煮湯要大人處理。"},
+            {q:"吃完飯後，爺爺想休息。小勇士較合適的做法是？", options:["大聲叫爺爺洗碗","開大電視，不理爺爺","幫忙收拾碗筷，讓爺爺休息"], a:2, why:"關心長輩，幫忙做力所能及的家務，讓爺爺休息。"},
+            {q:"妹妹不小心把水杯倒瀉了。哥哥較好的做法是？", options:["幫忙抹乾，並安慰她","取笑她，到處告訴別人","罵她，叫她以後不准喝水"], a:0, why:"家人出錯時，應幫忙和安慰，不應取笑或責罵。"},
+            {q:"一家人商量週末去哪裏玩，較好的做法是？", options:["只聽一個人的意見，其他人不能說話","大家說出想法，再一起決定","為了這件事大吵大鬧"], a:1, why:"家人商量事情時，應互相聆聽，再一起決定。"},
+            {q:"媽媽工作了一整天，回家很累。小勇士可以怎樣做？", options:["不停吵着要她買玩具","把房間弄得更亂","安靜地做功課，並幫忙做小事"], a:2, why:"家人累的時候，可以安靜做自己的事，並幫忙做小事。"},
+            {q:"以下哪一項「不正確」？", options:["對家人說話可以隨便大叫大罵","家人一起吃飯時可以分享學校的事","長輩說話時應專心聆聽"], a:0, why:"對家人也要有禮貌，不應隨便大叫大罵。"},
+            {q:"爸爸生病了，躺在床上休息。較合適的做法是？", options:["在爸爸房外大吵大鬧","保持安靜，讓爸爸好好休息","開大音樂，叫爸爸陪自己玩"], a:1, why:"家人生病時，應保持安靜，讓他好好休息。"}
           ]
         }
       ]
